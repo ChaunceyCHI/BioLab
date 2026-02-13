@@ -1,0 +1,5 @@
+{
+  "name": "BioLab: Yeast Population Dynamics",
+  "description": "An interactive biological experiment simulation platform exploring yeast population counting methods, error analysis, and hemocytometer usage.",
+  "requestFramePermissions": []
+}
